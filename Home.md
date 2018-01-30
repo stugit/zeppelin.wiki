@@ -4,14 +4,14 @@
 
 https://github.com/dylanmei/docker-zeppelin 
 
-`docker pull dylanmei/zeppelin
-sudo docker run --rm -p 8080:8080 dylanmei/zeppelin attach`
+docker pull dylanmei/zeppelin
+sudo docker run --rm -p 8080:8080 dylanmei/zeppelin attach
 
 ### Port forwarding, setup IPTABLES
 sudo iptables -t nat -A PREROUTING -i eth0 -p tcp -d 10.241.2.76 --dport 8080 -j DNAT --to 172.17.0.1:8080
-sudo iptables -A FORWARD -p tcp -i eth0 -d 172.17.0.1 --dport 8080 -j ACCEPT`
+sudo iptables -A FORWARD -p tcp -i eth0 -d 172.17.0.1 --dport 8080 -j ACCEPT
 
-`# Navigate to 10.241.2.76:8080 in a web browser `
+### Navigate to 10.241.2.76:8080 in a web browser
 
 
 
